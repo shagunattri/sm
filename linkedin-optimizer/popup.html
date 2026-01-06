@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Content Optimizer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="popup-header">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1>LinkedIn Optimizer</h1>
+    </header>
+
+    <div class="status-section">
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot"></span>
+        <span class="status-text" id="statusText">Checking LinkedIn...</span>
+      </div>
+    </div>
+
+    <div class="content-section">
+      <div class="tips-card">
+        <h3>📊 Quick Tips</h3>
+        <ul class="tips-list">
+          <li><strong>Hook:</strong> First 2-3 lines are crucial</li>
+          <li><strong>Length:</strong> 1,200-2,500 characters optimal</li>
+          <li><strong>Hashtags:</strong> Use 3-5 relevant tags</li>
+          <li><strong>CTA:</strong> Always include a call-to-action</li>
+          <li><strong>Format:</strong> Short paragraphs, line breaks</li>
+        </ul>
+      </div>
+
+      <button class="analyze-btn" id="analyzeBtn" disabled>
+        <span class="btn-icon">✨</span>
+        Analyze Current Post
+      </button>
+
+      <p class="helper-text" id="helperText">
+        Open a LinkedIn post draft to analyze
+      </p>
+    </div>
+
+    <footer class="popup-footer">
+      <p>v1.0 • Based on 2024-2025 LinkedIn best practices</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
