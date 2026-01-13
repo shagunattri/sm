@@ -33,7 +33,6 @@ All analysis is performed **locally in your browser** using JavaScript. Your pos
 | Permission | Purpose |
 |------------|---------|
 | `activeTab` | Detect when you're on LinkedIn and writing a post |
-| `scripting` | Inject the optimization panel into LinkedIn pages |
 | `host_permissions` (linkedin.com) | Only activate on LinkedIn website |
 
 ## Third-Party Services

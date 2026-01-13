@@ -3,7 +3,7 @@
   "name": "LinkedIn Content Optimizer",
   "version": "1.0.0",
   "description": "Optimize your LinkedIn posts for maximum engagement and reach",
-  "permissions": ["activeTab", "scripting"],
+  "permissions": ["activeTab"],
   "host_permissions": ["https://www.linkedin.com/*"],
   "action": {
     "default_popup": "popup.html",
