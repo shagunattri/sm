@@ -10,8 +10,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
       
       if (!tab.url?.includes('linkedin.com')) {
-        setStatus('inactive', 'Not on LinkedIn');
-        helperText.textContent = 'Navigate to LinkedIn to use this extension';
+        setStatus('inactive', 'Not on a supported platform');
+        helperText.textContent = 'Navigate to a supported platform to use this extension';
         return;
       }
 

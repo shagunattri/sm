@@ -1,10 +1,10 @@
-# Privacy Policy for LinkedIn Content Optimizer
+# Privacy Policy for PostCraft
 
-**Last Updated: January 6, 2026**
+**Last Updated: January 18, 2026**
 
 ## Overview
 
-LinkedIn Content Optimizer is a Chrome extension that helps users create high-engagement LinkedIn posts by providing real-time analysis and suggestions. Your privacy is important to us.
+PostCraft is a Chrome extension that helps users create high-engagement social media posts by providing real-time analysis and suggestions. Your privacy is important to us.
 
 ## Data Collection
 
@@ -14,7 +14,7 @@ LinkedIn Content Optimizer is a Chrome extension that helps users create high-en
 
 The extension only accesses:
 - **Post content you write**: Analyzed locally in your browser to provide optimization suggestions
-- **LinkedIn page elements**: To detect when you're writing a post and display the Optimize button
+- **Page elements**: To detect when you're writing a post and display the Optimize button
 
 ### What We Don't Do
 
@@ -32,8 +32,8 @@ All analysis is performed **locally in your browser** using JavaScript. Your pos
 
 | Permission | Purpose |
 |------------|---------|
-| `activeTab` | Detect when you're on LinkedIn and writing a post |
-| `host_permissions` (linkedin.com) | Only activate on LinkedIn website |
+| `activeTab` | Detect when you're on a supported platform and writing a post |
+| `host_permissions` | Only activate on supported websites |
 
 ## Third-Party Services
 

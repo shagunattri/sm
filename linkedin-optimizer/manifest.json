@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "LinkedIn Content Optimizer",
-  "version": "1.0.0",
-  "description": "Optimize your LinkedIn posts for maximum engagement and reach",
+  "name": "PostCraft - Social Content Optimizer",
+  "version": "1.1.0",
+  "description": "Create high-engagement social media posts with real-time analysis and suggestions",
   "permissions": ["activeTab"],
   "host_permissions": ["https://www.linkedin.com/*"],
   "action": {
